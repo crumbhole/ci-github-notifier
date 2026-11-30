@@ -3,7 +3,7 @@ module github.com/crumbhole/ci-github-notifier
 go 1.27.1
 
 require (
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/imroc/req/v3 v3.61.0
 )
 
